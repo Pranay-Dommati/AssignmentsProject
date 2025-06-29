@@ -24,10 +24,6 @@
 - **React.js**: Dynamic and responsive user interface.
 - **CSS & Tailwind CSS**: Modern styling for a clean design.
 
-### Deployment
-- **Digital Ocean App Platform**: Scalable and reliable hosting.
-- **GoDaddy**: Domain management for `getwritingdone.com` and `api.getwritingdone.com`.
-
 ---
 
 ## Installation
@@ -65,28 +61,7 @@
    ```bash
    npm start
    ```
-
----
-
-## Deployment
-### Backend
-1. Add a `Procfile` for deployment:
-   ```
-   web: gunicorn backend.wsgi
-   ```
-2. Add a `runtime.txt` for Python version:
-   ```
-   python-3.10.x
-   ```
-3. Deploy to Digital Ocean App Platform.
-
-### Frontend
-1. Build the React app:
-   ```bash
-   npm run build
-   ```
-2. Deploy the `build` directory to Digital Ocean App Platform.
-
+   
 ---
 
 ## Future Scope
@@ -94,15 +69,3 @@
 - **AI-Powered Matching**: Match assignments with suitable writers using machine learning.
 - **Payment Integration**: Add secure payment gateways for transactions.
 - **Gamification Features**: Introduce badges, ratings, and leaderboards.
-
----
-
-## License
-This project is licensed under the MIT License.
-
----
-
-## Contact
-For any inquiries or feedback, please contact:
-- **Email**: getwritingdone1@gmail.com
-- **Website**: [getwritingdone.com](https://getwritingdone.com)
